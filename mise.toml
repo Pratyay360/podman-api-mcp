@@ -1,0 +1,8 @@
+[tools]
+node = "latest"
+vercel = "latest"
+wrangler = "latest"
+
+[deps]
+bun = { auto = true }
+npm = { auto = true }
